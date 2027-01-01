@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="title desc">
+  <title id="title">Arman Sinha — Build Beyond the Frame</title>
+  <desc id="desc">An animated cinematic motion poster with a dark futuristic horizon, orbital light, scanline and glowing typography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.48" stop-color="#10152c"/>
+      <stop offset="1" stop-color="#080912"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54e7ff" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#54e7ff" stop-opacity="0.9"/>
+      <stop offset="0.72" stop-color="#a78bfa" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.58" stop-color="#c9f7ff"/>
+      <stop offset="1" stop-color="#b7a6ff"/>
+    </linearGradient>
+    <radialGradient id="glowA">
+      <stop offset="0" stop-color="#16d9ff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#16d9ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB">
+      <stop offset="0" stop-color="#9b6cff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#9b6cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="58" height="58" patternUnits="userSpaceOnUse">
+      <path d="M58 0H0V58" fill="none" stroke="#91a6d9" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="blur32" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="1600" height="620" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1600" height="620" fill="url(#bg)"/>
+    <ellipse cx="1190" cy="280" rx="520" ry="360" fill="url(#glowA)" filter="url(#blur32)"/>
+    <ellipse cx="300" cy="550" rx="470" ry="300" fill="url(#glowB)" filter="url(#blur32)"/>
+    <rect width="1600" height="620" fill="url(#grid)"/>
+
+    <g opacity="0.55" fill="#d7f9ff">
+      <circle cx="124" cy="120" r="1.5"/><circle cx="240" cy="75" r="1"/><circle cx="460" cy="145" r="1.2"/>
+      <circle cx="690" cy="65" r="1"/><circle cx="910" cy="130" r="1.4"/><circle cx="1090" cy="72" r="1"/>
+      <circle cx="1370" cy="120" r="1.3"/><circle cx="1490" cy="75" r="1"/>
+      <circle cx="80" cy="390" r="1"/><circle cx="360" cy="470" r="1.1"/><circle cx="640" cy="540" r="1"/>
+      <circle cx="980" cy="470" r="1.2"/><circle cx="1300" cy="530" r="1"/><circle cx="1510" cy="400" r="1.3"/>
+    </g>
+
+    <path d="M0 430 C300 390 460 485 760 425 S1250 370 1600 430" fill="none" stroke="#55dfff" stroke-opacity="0.12" stroke-width="2"/>
+    <path d="M0 472 C330 430 480 520 790 462 S1260 415 1600 470" fill="none" stroke="#9a84ff" stroke-opacity="0.12" stroke-width="1.5"/>
+    <path d="M0 525 H1600" stroke="#c7d8ff" stroke-opacity="0.13"/>
+
+    <g transform="translate(1195 300)" opacity="0.95">
+      <circle r="190" fill="none" stroke="#5ce8ff" stroke-opacity="0.18" stroke-width="1"/>
+      <circle r="145" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 11">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="96" fill="none" stroke="#67e8f9" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="90 24 12 24">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="10" fill="#baf7ff" filter="url(#glow)">
+        <animate attributeName="r" values="7;12;7" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="40" fill="none" stroke="#70eaff" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="r" values="34;54;34" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.45;0.03;0.45" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M-230 0H230M0 -230V230" stroke="#8eeeff" stroke-opacity="0.13" stroke-width="1"/>
+    </g>
+
+    <g fill="none" stroke="url(#beam)" filter="url(#glow)">
+      <path d="M-100 510H1700" stroke-width="2" opacity="0.85"/>
+      <path d="M-100 515H1700" stroke-width="10" opacity="0.18" filter="url(#blur32)"/>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="100" y="92" fill="#8eefff" font-size="15" font-weight="700" letter-spacing="5">INDEPENDENTLY BUILDING  /  2027</text>
+      <path d="M100 116H390" stroke="#70eaff" stroke-width="2" opacity="0.7"/>
+      <text x="92" y="270" fill="url(#titleGrad)" font-size="106" font-weight="800" letter-spacing="3" filter="url(#glow)">ARMAN</text>
+      <text x="92" y="372" fill="url(#titleGrad)" font-size="106" font-weight="800" letter-spacing="3" filter="url(#glow)">SINHA.</text>
+      <text x="100" y="425" fill="#e5f7ff" font-size="23" font-weight="600" letter-spacing="3">CODE IS THE MEDIUM. CURIOSITY IS THE ENGINE.</text>
+      <text x="101" y="466" fill="#91a7c8" font-size="15" letter-spacing="2">CSE  /  VIT VELLORE     •     AI SYSTEMS     •     SOFTWARE     •     RESEARCH</text>
+    </g>
+
+    <g font-family="monospace" font-size="12" fill="#8eefff" opacity="0.7">
+      <text x="100" y="570">[ BUILD ]</text>
+      <text x="220" y="570">[ BREAK ]</text>
+      <text x="345" y="570">[ UNDERSTAND ]</text>
+      <text x="535" y="570">[ REPEAT ]</text>
+      <text x="1370" y="570" text-anchor="end">SYSTEM STATUS: EVOLVING</text>
+    </g>
+
+    <rect x="0" y="-8" width="1600" height="3" fill="#c7f9ff" opacity="0.2">
+      <animate attributeName="y" values="-8;630;-8" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-500" y="0" width="420" height="620" fill="#ffffff" opacity="0.035" transform="skewX(-18)">
+      <animate attributeName="x" values="-600;1800" dur="11s" repeatCount="indefinite"/>
+    </rect>
+
+    <path d="M34 34H94M34 34V94M1566 34H1506M1566 34V94M34 586H94M34 586V526M1566 586H1506M1566 586V526" fill="none" stroke="#80eaff" stroke-opacity="0.65" stroke-width="2"/>
+    <rect x="1" y="1" width="1598" height="618" rx="24" fill="none" stroke="#a6c9ff" stroke-opacity="0.2"/>
+  </g>
+</svg>
