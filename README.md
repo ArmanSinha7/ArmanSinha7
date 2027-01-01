@@ -1,198 +1,219 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ArmanSinha7/ArmanSinha7/main/assets/cinematic-intro.svg" width="100%" alt="Arman Sinha — cinematic animated profile banner" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner.svg" />
+  <img alt="Arman Sinha — Computer Science Engineer in the Making" src="./assets/hero-banner.svg" width="100%" />
+</picture>
 
 <br/>
+<br/>
 
-<a href="https://github.com/ArmanSinha7"><img src="https://komarev.com/ghpvc/?username=ArmanSinha7&style=for-the-badge&color=111827&label=PROFILE+VIEWS" alt="Profile views" /></a>
-<a href="https://in.linkedin.com/in/arman-sinha-7ab233365"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:ayush050709@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY+HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/ArmanSinha7"><strong>GITHUB</strong></a>
+&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+<a href="https://in.linkedin.com/in/arman-sinha-7ab233365"><strong>LINKEDIN</strong></a>
+&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+<a href="#02--selected-work"><strong>PROJECTS</strong></a>
+&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+<a href="#03--research--experimentation"><strong>RESEARCH &amp; LABS</strong></a>
 
-### THE FUTURE DOESN'T SHIP ITSELF.
+<br/>
+<br/>
 
-*I build, experiment, break things, understand why — and build again.*
+<blockquote>
+  <em>&ldquo;I don&rsquo;t want to merely use the technology that shapes the future.<br/>
+  I want to understand how it works, build with it and contribute to what comes next.&rdquo;</em>
+</blockquote>
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/signal-divider.svg" width="100%" alt="" />
+</p>
 
-## 00 / THE STORY
+## 01 / THE ORIGIN &amp; DIRECTION
 
-I'm **Arman Sinha**, a Computer Science student at **VIT Vellore**.
+I&rsquo;m **Arman Sinha** &mdash; a **B.Tech Computer Science Engineering (Core)** student at **VIT Vellore** (`2025&ndash;2029`), pursuing a **Minor in Artificial Intelligence and Data Science** from **IIT Mandi**.
 
-I'm drawn to the space where **software engineering, artificial intelligence, and real-world problems** collide. I like going beyond tutorials: understanding the system, getting my hands dirty, and turning an idea into something that actually works.
+My path is deliberately built from the ground up: programming fundamentals and data structures first, then linear algebra, probability, classical machine learning, neural networks, deep learning, local LLM inference, graph neural networks, and the computer systems beneath them.
 
-This GitHub is my public workshop — algorithms, experiments, ambitious builds, unexpected bugs, and everything I learn along the way.
-
-> **The goal isn't to look like a builder. The goal is to become one.**
-
----
-
-## 01 / CURRENT TRANSMISSION
+I am **not** here to pretend I have already arrived. This profile is a living engineering notebook &mdash; real code, unfinished questions, experiments that teach me how things break, and steady iteration toward becoming an **AI / ML Engineer, Software Engineer, and Researcher**.
 
 <table>
-<tr>
-<td width="33%" valign="top">
-
-### ◈ INTELLIGENCE
-
-AI / ML · Deep Learning · GenAI
-
-Learning how models work, experimenting with data, and building useful AI-powered applications.
-
-</td>
-<td width="33%" valign="top">
-
-### ◈ ENGINEERING
-
-Full-stack · APIs · Systems
-
-Designing applications, connecting services, and understanding the engineering underneath the interface.
-
-</td>
-<td width="33%" valign="top">
-
-### ◈ FUNDAMENTALS
-
-DSA · C++ · Core CS
-
-Consistent problem-solving, stronger fundamentals, and learning to think in systems.
-
-</td>
-</tr>
+  <tr>
+    <td width="25%" valign="top">
+      <sub><b>DEGREE</b></sub><br/>
+      <strong>B.Tech CSE (Core)</strong><br/>
+      <sub>VIT Vellore &middot; 2025&ndash;2029</sub>
+    </td>
+    <td width="25%" valign="top">
+      <sub><b>MINOR PROGRAMME</b></sub><br/>
+      <strong>AI &amp; Data Science</strong><br/>
+      <sub>IIT Mandi</sub>
+    </td>
+    <td width="25%" valign="top">
+      <sub><b>ACADEMIC RECORD</b></sub><br/>
+      <strong>9.00 / 10 CGPA</strong><br/>
+      <sub>Previously reported</sub>
+    </td>
+    <td width="25%" valign="top">
+      <sub><b>MILESTONES</b></sub><br/>
+      <strong>Hacktoberfest 2026</strong><br/>
+      <sub>Google AI Professional Cert. &amp; AI learning credentials</sub>
+    </td>
+  </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/signal-divider.svg" width="100%" alt="" />
+</p>
 
-## 02 / SELECTED BUILDS
+## 02 / SELECTED WORK
 
-*Ideas made tangible. Each project is a different kind of problem to solve.*
+*Real repositories and honest scopes &mdash; no invented users, revenue, or fake screenshots.*
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚛 [TRUXIFY](https://github.com/ArmanSinha7/Truxify)
-
-**A broker-free, ML-powered freight platform.**
-
-Connecting manufacturers directly with truck drivers, with intelligent matching, live logistics workflows, and blockchain-backed transparency.
-
-**Flutter · Node.js · FastAPI · Polygon**
-
-</td>
-<td width="50%" valign="top">
-
-### 🥗 [NUTRIGHAR](https://github.com/ArmanSinha7/NutriGhar)
-
-**Nutrition tracking built around Indian food.**
-
-An offline-first companion for meal logging, calorie and protein tracking, family profiles, and local AI-assisted food understanding.
-
-**Flutter · Dart · SQLite · Gemma 3 · Ollama**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌲 [RUNRANGER](https://github.com/ArmanSinha7/RunRanger)
-
-**An AI running companion that gets you off your phone.**
-
-Turns a run or walk into an outdoor exploration mission, then encourages you to put the screen away and experience the world.
-
-**Python · FastAPI · Gemma 3 · Ollama · SQLite**
-
-</td>
-<td width="50%" valign="top">
-
-### 🔮 [PHANTOM ROOM](https://github.com/ArmanSinha7/phantom-room)
-
-**Environmental intelligence meets local AI storytelling.**
-
-Streams real sensor readings, detects unusual patterns, and transforms verified events into atmospheric investigative narratives.
-
-**ESP32 · React · TypeScript · FastAPI · SQLite**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ [DSA](https://github.com/ArmanSinha7/DSA)
-
-**The problem-solving logbook.**
-
-C++ solutions, algorithm practice, and a growing collection of problems solved one concept at a time.
-
-**C++ · Algorithms · Data Structures**
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 [ML-LEARNING](https://github.com/ArmanSinha7/ML-LEARNING)
-
-**The machine learning lab.**
-
-Experiments with ML algorithms, data analysis, model evaluation, and the practical side of learning AI.
-
-**Python · NumPy · Pandas · Scikit-learn**
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ArmanSinha7/NutriGhar">NUTRIGHAR</a></h3>
+      <p><strong>Offline-first Indian nutrition &amp; weight-management app.</strong></p>
+      <p>Built for my sister Ayushi Sinha (Hacktoberfest Week 1). Tracks Indian meals, calories, and protein with family profiles and local AI-assisted meal understanding that turns natural language into structured data.</p>
+      <sub><code>Flutter</code> &middot; <code>Dart</code> &middot; <code>SQLite</code> &middot; <code>Gemma 3 4B</code> &middot; <code>Ollama</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ArmanSinha7/RunRanger">RUNRANGER</a></h3>
+      <p><strong>AI running companion built to get you off your phone.</strong></p>
+      <p>Hacktoberfest Week 1 (<em>Touch Grass</em>). Generates outdoor exploration missions via local inference so technology nudges users from screens back into the physical world.</p>
+      <sub><code>Python</code> &middot; <code>FastAPI</code> &middot; <code>TypeScript</code> &middot; <code>Gemma 3 4B</code> &middot; <code>Ollama</code> &middot; <code>SQLite</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ArmanSinha7/phantom-room">PHANTOM ROOM</a></h3>
+      <p><strong>Environmental intelligence &amp; local AI storytelling.</strong></p>
+      <p>Hacktoberfest Open-Source AI Challenge Week 4 (<em>Ghost in the Machine</em>). Combines ESP32 sensor telemetry, anomaly detection, and local Ollama narratives driven by real readings.</p>
+      <sub><code>ESP32</code> &middot; <code>React</code> &middot; <code>TypeScript</code> &middot; <code>FastAPI</code> &middot; <code>SQLite</code> &middot; <code>Ollama</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ArmanSinha7/Truxify">TRUXIFY</a> <sub>&nbsp;<em>(open-source fork)</em></sub></h3>
+      <p><strong>ML-powered, broker-free freight marketplace.</strong></p>
+      <p>Fork of <a href="https://github.com/KanishJebaMathewM/Truxify"><code>KanishJebaMathewM/Truxify</code></a> connecting manufacturers directly with truck drivers, exploring logistics workflows, route matching, and blockchain-backed transparency.</p>
+      <sub><code>Flutter</code> &middot; <code>Node.js</code> &middot; <code>FastAPI</code> &middot; <code>Polygon</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ArmanSinha7/DSA">DSA</a></h3>
+      <p><strong>C++ data structures &amp; algorithms logbook.</strong></p>
+      <p>Consistent problem-solving track including LeetCode solutions, recursion, arrays, trees, graphs, <code>Prefix_Sum_Notes.md</code>, and an interactive <code>roadmap.html</code> tracker.</p>
+      <sub><code>C++</code> &middot; <code>Algorithms</code> &middot; <code>LeetCode</code> &middot; <code>98 top-level .cpp files</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ArmanSinha7/ML-LEARNING">ML-LEARNING</a></h3>
+      <p><strong>Machine learning lab &amp; experiments.</strong></p>
+      <p>Hands-on implementations started July 2026 covering classifiers, clustering (K-Means, hierarchical), association rules (Apriori, ECLAT), feature engineering, and evaluation.</p>
+      <sub><code>Python</code> &middot; <code>Jupyter</code> &middot; <code>Scikit-learn</code> &middot; <code>17 notebooks + 2 scripts</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ArmanSinha7/AI-Photo-enhancer">AI PHOTO ENHANCER</a></h3>
+      <p><strong>Image restoration &amp; super-resolution.</strong></p>
+      <p>Explores RRDB-Net generator + U-Net discriminator (Real-ESRGAN family) with Python and OpenCV preprocessing for denoising, contrast enhancement, and upscaling.</p>
+      <sub><code>Python</code> &middot; <code>OpenCV</code> &middot; <code>Deep Learning</code> &middot; <code>RRDB-Net</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ArmanSinha7/GNNTEMPORAL">GNNTEMPORAL</a> <sub>&nbsp;<em>(private research repo)</em></sub></h3>
+      <p><strong>Adaptive temporal graph learning for evolving NIDS.</strong></p>
+      <p>Private research-oriented implementation exploring GATv2 spatial encoding, drift detection, affected-region selection, and selective GRU state adaptation. No private source code is disclosed publicly.</p>
+      <sub><code>GNNs</code> &middot; <code>GATv2</code> &middot; <code>Temporal Learning</code> &middot; <code>Adaptive GRU</code></sub>
+    </td>
+  </tr>
 </table>
 
----
+### Additional Public Builds &amp; Coursework
 
-## 03 / THE TOOLKIT
+| Repository | Focus | Stack / Notes |
+| --- | --- | --- |
+| [`DNS-PROTOCOL`](https://github.com/ArmanSinha7/DNS-PROTOCOL) | *"Why Is the First Connection Slower?"* &mdash; wire-format DNS packet construction &amp; caching case study | Python &middot; Networking |
+| [`DeepLearning`](https://github.com/ArmanSinha7/DeepLearning) | Neural network fundamentals (`ANN.ipynb`) | Jupyter Notebook |
+| [`AI-ML-AND-DS-roadmap`](https://github.com/ArmanSinha7/AI-ML-AND-DS-roadmap) | Interactive AI/ML, Data Science, Linux &amp; OS learning roadmap (7 stars &middot; 2 forks) | HTML |
+| [`StudyMind`](https://github.com/ArmanSinha7/StudyMind) | Single-file AI study companion (quizzes, flashcards, Pomodoro, habits) | HTML |
+| [`Typer`](https://github.com/ArmanSinha7/Typer) | Free-typing and story-typing speed tracker | HTML |
+| [`Code2Create2025`](https://github.com/ArmanSinha7/Code2Create2025) | Ingredient-based food recommender prototype | Python |
+| [`System-App`](https://github.com/ArmanSinha7/System-App) | Personal productivity web app | TypeScript |
+| `VitNav` &amp; Coursework | Campus navigation prototype and university assignments | Local / Academic |
 
-<div align="center">
+<p align="center">
+  <img src="./assets/signal-divider.svg" width="100%" alt="" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,dart,html,css,react,nodejs,flutter,fastapi,postgres,mongodb,sqlite,git,github,linux,vscode,pytorch,tensorflow,opencv&perline=11" alt="Technologies and tools" />
+## 03 / RESEARCH &amp; EXPERIMENTATION
+
+<p align="center">
+  <img src="./assets/gnn-temporal.svg" width="100%" alt="GNNTEMPORAL conceptual architecture — GATv2 spatial encoding, drift detection, affected-region selection, and selective GRU adaptation" />
+</p>
+
+My curiosity extends beyond calling ready-made APIs. Areas of active study and experimentation:
+
+- **Mathematical foundations of ML:** linear algebra, probability, optimization, gradient descent, and backpropagation from first principles.
+- **Neural architectures &amp; temporal learning:** MLPs, CNNs, graph neural networks, drift detection, and adaptive recurrent state updates.
+- **Local LLM inference:** running Gemma 3 models privately through Ollama with structured prompt engineering and RAG concepts.
+- **Systems &amp; networking lab:** packet-level DNS implementation ([`DNS-PROTOCOL`](https://github.com/ArmanSinha7/DNS-PROTOCOL)) and an experimental ESP32 &harr; local server study measuring **TCP connection establishment and HTTP request timing**, comparing fresh connections against reused (keep-alive) connections.
+
+<p align="center">
+  <img src="./assets/signal-divider.svg" width="100%" alt="" />
+</p>
+
+## 04 / TECHNICAL LANDSCAPE
+
+*A combination of hands-on implementation and ongoing structured learning &mdash; not claims of mastery in every tool.*
+
+| Layer | Technologies &amp; Concepts |
+| --- | --- |
+| **Programming** | C &middot; C++ &middot; Python &middot; Java &middot; JavaScript &middot; TypeScript &middot; Dart &middot; R &middot; SQL |
+| **AI &amp; Data Science** | NumPy &middot; Pandas &middot; Matplotlib &middot; Seaborn &middot; Scikit-learn &middot; TensorFlow &middot; PyTorch &middot; OpenCV |
+| **Machine Learning** | Decision Trees &middot; Random Forest &middot; SVM &middot; KNN &middot; Naive Bayes &middot; Classification &middot; Regression &middot; Feature Engineering &middot; Model Evaluation |
+| **Deep Learning** | MLPs &middot; CNNs &middot; Neural Networks &middot; Activation Functions &middot; Backpropagation &middot; Gradient Descent &middot; Optimization |
+| **Generative AI** | LLMs &middot; Gemma 3 &middot; Ollama &middot; Local Inference &middot; Prompt Engineering &middot; RAG Concepts |
+| **Development** | React &middot; Node.js &middot; Flask &middot; Django &middot; FastAPI &middot; REST APIs &middot; HTML &middot; CSS |
+| **Databases** | PostgreSQL &middot; MySQL &middot; MongoDB &middot; SQLite |
+| **Systems &amp; Hardware** | Operating Systems &middot; Computer Networks &middot; Databases &middot; System Design &middot; Embedded Systems &middot; ESP32 &middot; Algorithms &amp; Data Structures |
+
+<p align="center">
+  <img src="./assets/signal-divider.svg" width="100%" alt="" />
+</p>
+
+## 05 / LIVE GITHUB TELEMETRY
+
+<p align="center">
+  <img width="49%" src="./profile/stats.svg" alt="Live GitHub statistics for ArmanSinha7 (generated via GitHub Actions)" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Top languages for ArmanSinha7 (generated via GitHub Actions)" />
+</p>
+
+<p align="center">
+  <sub>Stats SVGs are auto-regenerated daily via <code>.github/workflows/update-stats.yml</code>. Private repositories such as <code>GNNTEMPORAL</code> are excluded from public counts.</sub>
+</p>
 
 <br/>
 
-<img src="https://img.shields.io/badge/LOCAL%20AI-Gemma%20%2B%20Ollama-111827?style=flat-square" alt="Local AI" />
-<img src="https://img.shields.io/badge/DATA-NumPy%20%7C%20Pandas%20%7C%20Scikit--learn-111827?style=flat-square" alt="Data stack" />
-<img src="https://img.shields.io/badge/BACKEND-FastAPI%20%7C%20Node.js-111827?style=flat-square" alt="Backend stack" />
-
-</div>
-
----
-
-## 04 / THE NEXT FRONTIER
-
-Things I want to get exceptionally good at:
-
-- **AI that ships:** machine learning, deep learning, generative AI, and practical LLM systems.
-- **Intelligent systems:** graph neural networks, temporal learning, and models that adapt as data evolves.
-- **Engineering depth:** operating systems, networking, databases, system design, and scalable software.
-- **Building in public:** shipping projects, learning from feedback, and contributing to open source.
-
----
-
-## 05 / SIGNAL FROM THE WORKSHOP
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ArmanSinha7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ArmanSinha7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<a href="https://github.com/ArmanSinha7">
+  <img src="./assets/footer-horizon.svg" width="100%" alt="Still learning. Still building. Still just getting started. — Arman Sinha" />
+</a>
 
 <br/>
+<br/>
 
-<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArmanSinha7&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
-
-</div>
-
----
-
-<div align="center">
-
-### BUILT WITH CURIOSITY. POWERED BY CONSISTENCY.
-
-**No finish line. Just the next iteration.**
-
-<a href="https://github.com/ArmanSinha7">GITHUB</a>　·　<a href="https://in.linkedin.com/in/arman-sinha-7ab233365">LINKEDIN</a>　·　<a href="mailto:ayush050709@gmail.com">SAY HELLO</a>
+<sub>
+  <a href="https://github.com/ArmanSinha7">github.com/ArmanSinha7</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://in.linkedin.com/in/arman-sinha-7ab233365">linkedin.com/in/arman-sinha-7ab233365</a>
+  <!-- Uncomment only after Arman confirms public display:
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:ayush050709@gmail.com">ayush050709@gmail.com</a>
+  -->
+</sub>
 
 </div>
