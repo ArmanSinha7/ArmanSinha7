@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="gnnTitle gnnDesc">
+  <title id="gnnTitle">GNNTEMPORAL — Conceptual Architecture Diagram</title>
+  <desc id="gnnDesc">Conceptual pipeline showing GATv2 spatial graph encoding, drift detection, affected-region selection, and selective GRU state adaptation for evolving network graphs. No private source code is depicted.</desc>
+
+  <defs>
+    <linearGradient id="gnnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02050d"/>
+      <stop offset="52%" stop-color="#060f22"/>
+      <stop offset="100%" stop-color="#040814"/>
+    </linearGradient>
+    <radialGradient id="gnnGlow" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#02050d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pipeLine" gradientUnits="userSpaceOnUse" x1="286" y1="134" x2="906" y2="134">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <clipPath id="gnnClip">
+      <rect width="1200" height="280" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#gnnClip)">
+    <rect width="1200" height="280" fill="url(#gnnBg)"/>
+    <rect width="1200" height="280" fill="url(#gnnGlow)"/>
+
+    <!-- Header bar -->
+    <g font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, monospace" font-size="10.5" letter-spacing="2.2">
+      <circle cx="46" cy="34" r="3" fill="#818cf8">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="60" y="37.5" fill="#c7d2fe">GNNTEMPORAL · PRIVATE RESEARCH REPOSITORY</text>
+      <text x="1154" y="37.5" text-anchor="end" fill="#64748b">CONCEPTUAL ARCHITECTURE ONLY</text>
+    </g>
+
+    <!-- Connector rails + animated pulses -->
+    <g stroke="url(#pipeLine)" stroke-width="1.8" stroke-opacity="0.82" fill="none">
+      <line x1="286" y1="134" x2="322" y2="134"/>
+      <line x1="574" y1="134" x2="610" y2="134"/>
+      <line x1="862" y1="134" x2="898" y2="134"/>
+      <polygon points="321,129.5 331,134 321,138.5" fill="#38bdf8" stroke="none"/>
+      <polygon points="609,129.5 619,134 609,138.5" fill="#38bdf8" stroke="none"/>
+      <polygon points="897,129.5 907,134 897,138.5" fill="#818cf8" stroke="none"/>
+    </g>
+
+    <!-- Travelling connector dots (explicit cx for t=0 and reduced motion) -->
+    <circle cx="304" cy="134" r="3" fill="#22d3ee">
+      <animate attributeName="cx" values="288;322" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="592" cy="134" r="3" fill="#38bdf8">
+      <animate attributeName="cx" values="576;610" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="134" r="3" fill="#a5b4fc">
+      <animate attributeName="cx" values="864;898" dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Card 1: GATv2 Spatial Graph Encoding -->
+    <g transform="translate(46,62)">
+      <rect width="240" height="146" rx="10" fill="#0b152a" fill-opacity="0.82" stroke="#1e3a5f" stroke-width="1"/>
+      <text x="16" y="24" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#22d3ee">01 / SPATIAL</text>
+      <text x="16" y="42" font-family="'SF Pro Display', 'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">GATv2 Graph Encoding</text>
+      <g stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2">
+        <line x1="68" y1="90" x2="120" y2="70"/>
+        <line x1="68" y1="90" x2="112" y2="118"/>
+        <line x1="120" y1="70" x2="176" y2="94"/>
+        <line x1="112" y1="118" x2="176" y2="94"/>
+        <line x1="120" y1="70" x2="112" y2="118" stroke="#22d3ee" stroke-opacity="0.75"/>
+      </g>
+      <circle cx="68" cy="90" r="5" fill="#38bdf8"/>
+      <circle cx="120" cy="70" r="6" fill="#e0f2fe">
+        <animate attributeName="r" values="5;7;5" dur="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="112" cy="118" r="4.5" fill="#22d3ee"/>
+      <circle cx="176" cy="94" r="5.5" fill="#818cf8"/>
+      <text x="16" y="136" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="8.5" fill="#64748b">attention-weighted topology</text>
+    </g>
+
+    <!-- Card 2: Drift Detection -->
+    <g transform="translate(334,62)">
+      <rect width="240" height="146" rx="10" fill="#0b152a" fill-opacity="0.82" stroke="#1e3a5f" stroke-width="1"/>
+      <text x="16" y="24" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#38bdf8">02 / MONITOR</text>
+      <text x="16" y="42" font-family="'SF Pro Display', 'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Drift Detection</text>
+      <line x1="20" y1="84" x2="220" y2="84" stroke="#818cf8" stroke-dasharray="4 4" stroke-width="1" stroke-opacity="0.65"/>
+      <polyline points="20,108 48,105 74,110 98,98 124,104 146,74 166,68 188,88 220,94" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="166" cy="68" r="5" fill="#a5b4fc">
+        <animate attributeName="r" values="4;7.5;4" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="16" y="136" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="8.5" fill="#64748b">streaming distribution shift</text>
+    </g>
+
+    <!-- Card 3: Affected-Region Selection -->
+    <g transform="translate(622,62)">
+      <rect width="240" height="146" rx="10" fill="#0b152a" fill-opacity="0.82" stroke="#1e3a5f" stroke-width="1"/>
+      <text x="16" y="24" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#7dd3fc">03 / LOCALIZE</text>
+      <text x="16" y="42" font-family="'SF Pro Display', 'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Affected-Region Selection</text>
+      <circle cx="48" cy="88" r="3.5" fill="#334155"/>
+      <circle cx="72" cy="116" r="3.5" fill="#334155"/>
+      <circle cx="192" cy="76" r="3.5" fill="#334155"/>
+      <circle cx="198" cy="114" r="3.5" fill="#334155"/>
+      <line x1="48" y1="88" x2="72" y2="116" stroke="#1e293b" stroke-width="1"/>
+      <line x1="192" y1="76" x2="198" y2="114" stroke="#1e293b" stroke-width="1"/>
+      <ellipse cx="128" cy="94" rx="40" ry="30" fill="#22d3ee" fill-opacity="0.09" stroke="#22d3ee" stroke-width="1" stroke-dasharray="3 3">
+        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" repeatCount="indefinite"/>
+      </ellipse>
+      <line x1="106" y1="86" x2="138" y2="78" stroke="#38bdf8" stroke-width="1.4"/>
+      <line x1="138" y1="78" x2="148" y2="108" stroke="#38bdf8" stroke-width="1.4"/>
+      <line x1="106" y1="86" x2="148" y2="108" stroke="#22d3ee" stroke-width="1.2"/>
+      <circle cx="106" cy="86" r="4.5" fill="#22d3ee"/>
+      <circle cx="138" cy="78" r="4.5" fill="#e0f2fe"/>
+      <circle cx="148" cy="108" r="4.5" fill="#38bdf8"/>
+      <text x="16" y="136" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="8.5" fill="#64748b">targeted subgraph isolation</text>
+    </g>
+
+    <!-- Card 4: Selective GRU State Adaptation -->
+    <g transform="translate(910,62)">
+      <rect width="244" height="146" rx="10" fill="#0b152a" fill-opacity="0.82" stroke="#312e81" stroke-width="1"/>
+      <text x="16" y="24" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#a5b4fc">04 / ADAPT</text>
+      <text x="16" y="42" font-family="'SF Pro Display', 'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Selective GRU Adaptation</text>
+      <rect x="44" y="72" width="46" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.2"/>
+      <text x="67" y="98" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" fill="#7dd3fc">h_t-1</text>
+      <line x1="90" y1="94" x2="132" y2="94" stroke="#818cf8" stroke-width="1.5"/>
+      <rect x="132" y="72" width="68" height="44" rx="8" fill="#172554" fill-opacity="0.8" stroke="#818cf8" stroke-width="1.3">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="166" y="98" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" fill="#e0e7ff">h_t</text>
+      <circle cx="111" cy="94" r="3" fill="#e0f2fe">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="2.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="16" y="136" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="8.5" fill="#64748b">evolving intrusion detection</text>
+    </g>
+
+    <!-- Bottom editorial caption -->
+    <text x="600" y="246" text-anchor="middle" font-family="'SF Pro Display', 'Inter', system-ui, sans-serif" font-size="11.5" letter-spacing="1.2" fill="#cbd5e1">“THE QUESTION IS NEVER JUST WHETHER A MODEL WORKS. IT’S WHY IT WORKS, HOW IT LEARNS, AND HOW IT ADAPTS.”</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.5" ry="13.5" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  </g>
+</svg>
