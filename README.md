@@ -217,3 +217,9 @@ My curiosity extends beyond calling ready-made APIs. Areas of active study and e
 </sub>
 
 </div>
+
+---
+
+## CINEMATIC DOCUMENTARY
+
+The 80-second film treatment and runnable Remotion scaffold live in [`film/`](./film/).
