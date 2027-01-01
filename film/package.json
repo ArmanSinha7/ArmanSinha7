@@ -1,0 +1,21 @@
+{
+  "name": "arman-sinha-film",
+  "version": "1.0.0",
+  "private": true,
+  "description": "80-second cinematic technology documentary for Arman Sinha (Remotion).",
+  "scripts": {
+    "start": "remotion studio",
+    "render": "remotion render src/index.ts Documentary out/arman-sinha-documentary.mp4 --codec=h264 --crf=16",
+    "still": "remotion still src/index.ts Documentary out/poster.png --frame=4680"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.220"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}
