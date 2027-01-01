@@ -1,90 +1,198 @@
 <div align="center">
 
-# 👋 Hi, I'm Arman Sinha
+<img src="https://raw.githubusercontent.com/ArmanSinha7/ArmanSinha7/main/assets/cinematic-intro.svg" width="100%" alt="Arman Sinha — cinematic animated profile banner" />
 
-### CSE @ VIT Vellore • Building with AI, ML & Data • Grinding DSA
+<br/>
 
-<p>
-  <a href="https://in.linkedin.com/in/arman-sinha-7ab233365"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ayush050709@gmail.com"><img src="https://img.shields.io/badge/Email-ayush050709-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<a href="https://github.com/ArmanSinha7"><img src="https://komarev.com/ghpvc/?username=ArmanSinha7&style=for-the-badge&color=111827&label=PROFILE+VIEWS" alt="Profile views" /></a>
+<a href="https://in.linkedin.com/in/arman-sinha-7ab233365"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ayush050709@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY+HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+### THE FUTURE DOESN'T SHIP ITSELF.
+
+*I build, experiment, break things, understand why — and build again.*
 
 </div>
 
 ---
 
-## 🚀 What I'm Working On
+## 00 / THE STORY
 
-- 🧠 **DSA & LeetCode** — consistently solving problems and building my fundamentals
-- 🤖 **AI / ML / Data Science** — learning, experimenting, and turning concepts into projects
-- 💻 **Software Engineering** — improving C++, Python, Java, Git, APIs and core CS
-- 📚 **Core CS** — DSA, OOP, Operating Systems, Computer Networks and DBMS
+I'm **Arman Sinha**, a Computer Science student at **VIT Vellore**.
 
-> **Tried. Failed. Failed again. Better.**
+I'm drawn to the space where **software engineering, artificial intelligence, and real-world problems** collide. I like going beyond tutorials: understanding the system, getting my hands dirty, and turning an idea into something that actually works.
 
----
+This GitHub is my public workshop — algorithms, experiments, ambitious builds, unexpected bugs, and everything I learn along the way.
 
-## 🧰 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,c,r,bash,matlab,html,css,mysql,postgres,mongodb,sqlite,redis,tensorflow,pytorch,opencv,git,github,linux,vscode,githubactions&perline=12" alt="Arman's tech stack" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-161B22?style=flat-square" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Scikit--learn-161B22?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Seaborn-161B22?style=flat-square" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-161B22?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/REST%20API-161B22?style=flat-square" alt="REST API" />
-</p>
+> **The goal isn't to look like a builder. The goal is to become one.**
 
 ---
 
-## 📌 Featured Repositories
+## 01 / CURRENT TRANSMISSION
 
-| Repository | Focus |
-|---|---|
-| [DSA](https://github.com/ArmanSinha7/DSA) | LeetCode solutions, problem solving & DSA practice |
-| [ML-LEARNING](https://github.com/ArmanSinha7/ML-LEARNING) | Machine Learning experiments and learning |
-| [AI-Photo-enhancer](https://github.com/ArmanSinha7/AI-Photo-enhancer) | AI-based image enhancement |
-| [StudyMind](https://github.com/ArmanSinha7/StudyMind) | Productivity / study-focused project |
-| [VitNav](https://github.com/ArmanSinha7/VitNav) | VIT-focused navigation project |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ◈ INTELLIGENCE
+
+AI / ML · Deep Learning · GenAI
+
+Learning how models work, experimenting with data, and building useful AI-powered applications.
+
+</td>
+<td width="33%" valign="top">
+
+### ◈ ENGINEERING
+
+Full-stack · APIs · Systems
+
+Designing applications, connecting services, and understanding the engineering underneath the interface.
+
+</td>
+<td width="33%" valign="top">
+
+### ◈ FUNDAMENTALS
+
+DSA · C++ · Core CS
+
+Consistent problem-solving, stronger fundamentals, and learning to think in systems.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎮 Coding Mode
+## 02 / SELECTED BUILDS
+
+*Ideas made tangible. Each project is a different kind of problem to solve.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚛 [TRUXIFY](https://github.com/ArmanSinha7/Truxify)
+
+**A broker-free, ML-powered freight platform.**
+
+Connecting manufacturers directly with truck drivers, with intelligent matching, live logistics workflows, and blockchain-backed transparency.
+
+**Flutter · Node.js · FastAPI · Polygon**
+
+</td>
+<td width="50%" valign="top">
+
+### 🥗 [NUTRIGHAR](https://github.com/ArmanSinha7/NutriGhar)
+
+**Nutrition tracking built around Indian food.**
+
+An offline-first companion for meal logging, calorie and protein tracking, family profiles, and local AI-assisted food understanding.
+
+**Flutter · Dart · SQLite · Gemma 3 · Ollama**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌲 [RUNRANGER](https://github.com/ArmanSinha7/RunRanger)
+
+**An AI running companion that gets you off your phone.**
+
+Turns a run or walk into an outdoor exploration mission, then encourages you to put the screen away and experience the world.
+
+**Python · FastAPI · Gemma 3 · Ollama · SQLite**
+
+</td>
+<td width="50%" valign="top">
+
+### 🔮 [PHANTOM ROOM](https://github.com/ArmanSinha7/phantom-room)
+
+**Environmental intelligence meets local AI storytelling.**
+
+Streams real sensor readings, detects unusual patterns, and transforms verified events into atmospheric investigative narratives.
+
+**ESP32 · React · TypeScript · FastAPI · SQLite**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ [DSA](https://github.com/ArmanSinha7/DSA)
+
+**The problem-solving logbook.**
+
+C++ solutions, algorithm practice, and a growing collection of problems solved one concept at a time.
+
+**C++ · Algorithms · Data Structures**
+
+</td>
+<td width="50%" valign="top">
+
+### 🧪 [ML-LEARNING](https://github.com/ArmanSinha7/ML-LEARNING)
+
+**The machine learning lab.**
+
+Experiments with ML algorithms, data analysis, model evaluation, and the practical side of learning AI.
+
+**Python · NumPy · Pandas · Scikit-learn**
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 / THE TOOLKIT
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="760" alt="Mario coding" />
-  <br />
-  <sub>🎵 Code • Learn • Repeat</sub>
+
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,dart,html,css,react,nodejs,flutter,fastapi,postgres,mongodb,sqlite,git,github,linux,vscode,pytorch,tensorflow,opencv&perline=11" alt="Technologies and tools" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/LOCAL%20AI-Gemma%20%2B%20Ollama-111827?style=flat-square" alt="Local AI" />
+<img src="https://img.shields.io/badge/DATA-NumPy%20%7C%20Pandas%20%7C%20Scikit--learn-111827?style=flat-square" alt="Data stack" />
+<img src="https://img.shields.io/badge/BACKEND-FastAPI%20%7C%20Node.js-111827?style=flat-square" alt="Backend stack" />
+
 </div>
 
 ---
 
-## 🎯 Current Direction
+## 04 / THE NEXT FRONTIER
 
-**DSA → Strong CS fundamentals → Machine Learning → Deep Learning → GenAI / LLMs → Real-world AI projects**
+Things I want to get exceptionally good at:
 
-My goal is to keep building, keep learning, and become genuinely strong at both **software engineering and AI**.
+- **AI that ships:** machine learning, deep learning, generative AI, and practical LLM systems.
+- **Intelligent systems:** graph neural networks, temporal learning, and models that adapt as data evolves.
+- **Engineering depth:** operating systems, networking, databases, system design, and scalable software.
+- **Building in public:** shipping projects, learning from feedback, and contributing to open source.
 
 ---
 
-## 📊 GitHub Stats
+## 05 / SIGNAL FROM THE WORKSHOP
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ArmanSinha7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="32%" alt="Arman's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=ArmanSinha7&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" width="32%" alt="Arman's GitHub Streak (IST)" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ArmanSinha7&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" width="32%" alt="Arman's Top Languages" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ArmanSinha7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ArmanSinha7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<br/>
+
+<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArmanSinha7&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+
 </div>
 
 ---
 
 <div align="center">
 
-### 🔥 Code. Learn. Build. Repeat.
+### BUILT WITH CURIOSITY. POWERED BY CONSISTENCY.
+
+**No finish line. Just the next iteration.**
+
+<a href="https://github.com/ArmanSinha7">GITHUB</a>　·　<a href="https://in.linkedin.com/in/arman-sinha-7ab233365">LINKEDIN</a>　·　<a href="mailto:ayush050709@gmail.com">SAY HELLO</a>
 
 </div>
